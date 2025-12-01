@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="leaf_green">#7AD7C1</color>
+    <color name="forest_green">#0D9488</color>
+    <color name="sky_blue">#38BDF8</color>
+    <color name="light_cream">#F4F9FF</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="banner_navy">#0B3B60</color>
+    <color name="soft_purple">#8B93FF</color>
+</resources>

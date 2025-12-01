@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Grocery Watch</string>
+    <string name="dialog_save_title">Name this list</string>
+    <string name="dialog_save_hint">Enter a list name</string>
+    <string name="dialog_save_confirm">Save</string>
+    <string name="dialog_load_title">Pick a saved list</string>
+    <string name="toast_add_items_first">Add items before saving</string>
+    <string name="toast_name_required">Please enter a list name</string>
+    <string name="toast_saved_list">Saved list: %1$s</string>
+    <string name="toast_no_saved_lists">No saved lists yet</string>
+</resources>
